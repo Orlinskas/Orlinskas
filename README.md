@@ -1,7 +1,7 @@
 **Lead Mobile Developer · Kotlin Multiplatform · Fintech** · 📍 Valencia, Spain
 
 I build Android and iOS apps from a single Kotlin Multiplatform codebase.
-7 years in mobile; since 2023 I lead mobile at **Kauri Finance** and own it end to end — architecture, code quality, releases.
+7 years in mobile; since 2023 I lead mobile at **Kauri Finance** (**XONO Group**) and own it end to end — architecture, code quality, releases.
 
 ## 🛠 What I built
 
@@ -12,6 +12,15 @@ I build Android and iOS apps from a single Kotlin Multiplatform codebase.
 - **Observability** — OpenTelemetry tracing for every network call, Crashlytics
 - **Delivery** — per-app release pipelines on GitHub Actions + fastlane
 - **Team** — hiring process and interview loop for KMP developers
+
+## 🧭 Leadership
+
+- **Technical direction** — chose the KMP architecture and the library stack so one codebase serves 4 apps on 2 platforms; explain trade-offs to the team and to the business
+- **Team** — plan the work and set priorities, split big features into small tasks, give estimates, review code, mentor developers with regular feedback
+- **Hiring** — wrote the role profile and a 2-hour interview loop for KMP developers; run technical interviews and onboard new hires
+- **Engineering standards** — written team rules for architecture, error handling and money formatting; introduced an AI-assisted workflow (Claude Code with project rules, custom skills, Jira and Grafana integrations) with clear guardrails
+- **Cross-team work** — daily with backend, QA and product: OpenAPI contract sync, clear QA hand-offs, App Store review communication
+- **Ownership** — own Google Play and App Store releases for all 4 apps; lead production investigations with tracing and logs; the E2E suite catches backend regressions on the test environment before they reach users
 
 ## 🧰 Stack
 
