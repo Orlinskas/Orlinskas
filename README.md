@@ -1,7 +1,6 @@
 **Lead Mobile Developer · Kotlin Multiplatform · Fintech/E-commerce/Logistics** · 📍 Valencia, Spain
 
-I build Android and iOS apps from a single Kotlin Multiplatform codebase.
-7 years in mobile; since 2023 I lead mobile and own it end to end — architecture, code quality, releases.
+I build Android and iOS apps. 7 years in mobile; since 2023 I lead mobile and own it end to end — architecture, code quality, releases.
 
 ## What I built
 
