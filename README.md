@@ -14,9 +14,9 @@ I build Android and iOS apps. 7 years in mobile; since 2023 I lead mobile and ow
 
 ## Leadership
 
-- **Technical direction** — chose the KMP architecture and stack: one codebase, 4 apps, 2 platforms
+- **Technical direction** — chose the architecture and stack
 - **Team** — planning, priorities, estimates, code review, mentoring
-- **Hiring** — role profile, 2-hour interview loop for KMP developers, onboarding
+- **Hiring** — role profile, 2-hour interview loop for developers, onboarding
 - **Engineering standards** — written team rules and an AI-assisted workflow (Claude Code) with clear guardrails
 - **Ownership** — releases of all 4 apps, production investigations, daily work with backend, QA and product
 
